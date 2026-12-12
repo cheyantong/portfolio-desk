@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>总览 · 投资执行档案</title>
+  <link rel="stylesheet" href="assets/style.css?v=20261212185442">
+</head>
+<body data-page="home" class="locked">
+  <div class="top-stripe"></div>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <div class="brand-mark">执</div>
+        <div class="brand-text">
+          <div class="brand-title">投资执行档案</div>
+          <div class="brand-sub">PORTFOLIO · FIELD NOTES</div>
+        </div>
+      </a>
+      <nav class="site-nav" aria-label="主导航"><a href="index.html" class="active">总览</a><a href="portfolio.html">配置与纪律</a><a href="targets.html">买卖目标</a><a href="options.html">Sell Put</a><a href="manual.html">手册与规则</a><a href="sheets.html">原表</a></nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <div class="eyebrow">13F · PORTFOLIO FIELD NOTES</div>
+        <h1>在市场里，<br>记录每一笔执行。</h1>
+        <p class="hero-lead">目标配置、斐波那契买卖阶梯、Sell Put 担保监控与交易铁律。本地全量看板，与工作簿每日同步。</p>
+        <div class="chip-row" id="hero-chips"></div>
+      </div>
+      <div class="stamp-box">
+        <div class="stamp-kicker">TRADING DESK</div>
+        <div class="stamp-title">DISCIPLINE<br>NOTES</div>
+        <div class="stamp-meta" id="stamp-date">EST. 2026</div>
+      </div>
+    </section>
+
+    <section class="kpi-grid" id="home-kpis"></section>
+
+    <section>
+      <div class="sec-head">
+        <div>
+          <div class="eyebrow">DESK SELECTS</div>
+          <h2>今日优先挂单</h2>
+        </div>
+        <div class="sec-right">
+          <div class="seg-group" id="featured-tabs">
+            <button class="btn btn-active" data-kind="all">全部优先</button>
+            <button class="btn" data-kind="sell">卖出止盈</button>
+            <button class="btn" data-kind="buy">买入补仓</button>
+            <button class="btn" data-kind="option">Sell Put</button>
+          </div>
+          <span id="featured-count"></span>
+          <a href="targets.html">全部标的 →</a>
+        </div>
+      </div>
+      <div class="card-grid-3" id="featured-grid"></div>
+    </section>
+
+    <section>
+      <div class="sec-head">
+        <div>
+          <div class="eyebrow">DISPATCHES</div>
+          <h2>信号简报与纪律提醒</h2>
+        </div>
+        <div class="sec-right"><a href="portfolio.html">查看完整配置 →</a></div>
+      </div>
+      <div class="card-grid-2" id="signal-grid"></div>
+    </section>
+    </main>
+  <footer class="wrap site-footer">
+    <span>仅作个人研究与交易纪律记录，不构成任何投资建议</span>
+    <span id="footer-meta"></span>
+  </footer>
+  <script src="assets/vault.js?v=20261212185442"></script>
+  <script src="assets/app.js?v=20261212185442"></script>
+</body>
+</html>

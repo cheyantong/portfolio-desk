@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sell Put · 投资执行档案</title>
+  <link rel="stylesheet" href="assets/style.css?v=20261212185442">
+</head>
+<body data-page="options" class="locked">
+  <div class="top-stripe"></div>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <div class="brand-mark">执</div>
+        <div class="brand-text">
+          <div class="brand-title">投资执行档案</div>
+          <div class="brand-sub">PORTFOLIO · FIELD NOTES</div>
+        </div>
+      </a>
+      <nav class="site-nav" aria-label="主导航"><a href="index.html">总览</a><a href="portfolio.html">配置与纪律</a><a href="targets.html">买卖目标</a><a href="options.html" class="active">Sell Put</a><a href="manual.html">手册与规则</a><a href="sheets.html">原表</a></nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="page-head">
+      <div>
+        <div class="eyebrow">CASH-SECURED PUT MONITOR</div>
+        <h1>Sell Put 监控与平仓挂单</h1>
+        <p>跟踪实值承压、真实保本价、BSM 半程平仓价与绿字「优先挂单价」，支持一键复制买回平仓指令。</p>
+      </div>
+      <div class="page-meta" id="opt-count"></div>
+    </div>
+
+    <section class="kpi-grid" id="opt-kpis"></section>
+
+    <div class="filter-bar">
+      <input type="search" id="opt-q" placeholder="搜索标的或平仓建议…">
+      <select id="opt-status">
+        <option value="">全部风险状态</option>
+        <option value="深实值">深实值</option>
+        <option value="实值承压">实值承压</option>
+        <option value="贴近行权">贴近行权</option>
+        <option value="虚值安全">虚值安全</option>
+      </select>
+      <select id="opt-pnl">
+        <option value="">全部盈亏</option>
+        <option value="loss">仅看浮亏</option>
+        <option value="win">仅看盈利</option>
+      </select>
+      <div class="seg-group" id="opt-view">
+        <button class="btn btn-active" data-view="cards">卡片</button>
+        <button class="btn" data-view="table">表格</button>
+      </div>
+      <button class="btn" id="opt-reset">重置</button>
+    </div>
+
+    <div id="opt-out"></div>
+    </main>
+  <footer class="wrap site-footer">
+    <span>仅作个人研究与交易纪律记录，不构成任何投资建议</span>
+    <span id="footer-meta"></span>
+  </footer>
+  <script src="assets/vault.js?v=20261212185442"></script>
+  <script src="assets/app.js?v=20261212185442"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>原表 · 投资执行档案</title>
+  <link rel="stylesheet" href="assets/style.css?v=20261212185442">
+</head>
+<body data-page="sheets" class="locked">
+  <div class="top-stripe"></div>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <div class="brand-mark">执</div>
+        <div class="brand-text">
+          <div class="brand-title">投资执行档案</div>
+          <div class="brand-sub">PORTFOLIO · FIELD NOTES</div>
+        </div>
+      </a>
+      <nav class="site-nav" aria-label="主导航"><a href="index.html">总览</a><a href="portfolio.html">配置与纪律</a><a href="targets.html">买卖目标</a><a href="options.html">Sell Put</a><a href="manual.html">手册与规则</a><a href="sheets.html" class="active">原表</a></nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="page-head">
+      <div>
+        <div class="eyebrow">WORKBOOK FULL MIRROR · 10 SHEETS</div>
+        <h1>投资执行表 · 10 页原表</h1>
+        <p>完整还原工作簿全部 10 个页签（含「信守明天分析」与各页底部执行计划）；其中 7 张行情页签随顶部实时行情每 1 分钟联动刷新，右上角小黄点为公式格，悬停可看原公式。</p>
+      </div>
+      <div class="page-meta" id="xl-meta"></div>
+    </div>
+
+    <div class="sheet-tabs" id="xl-tabs"></div>
+
+    <div class="filter-bar">
+      <input type="search" id="xl-q" placeholder="表内关键词检索（自动保留表头与命中行）…">
+      <label class="check-pill"><input type="checkbox" id="xl-freeze" checked>冻结首两列</label>
+      <label class="check-pill"><input type="checkbox" id="xl-compact" checked>紧凑字号</label>
+      <label class="check-pill"><input type="checkbox" id="xl-formulas">显示原公式</label>
+      <a class="btn btn-primary" id="xl-xlsx" download>下载原表 (.xlsx)</a>
+      <a class="btn" id="xl-csv" download>导出 CSV</a>
+      <button class="btn" id="xl-copy" type="button">复制整表</button>
+      <button class="btn" id="xl-reset" type="button">重置</button>
+    </div>
+
+    <div class="xl-wrap" id="xl-out"></div>
+    </main>
+  <footer class="wrap site-footer">
+    <span>仅作个人研究与交易纪律记录，不构成任何投资建议</span>
+    <span id="footer-meta"></span>
+  </footer>
+  <script src="assets/vault.js?v=20261212185442"></script>
+  <script src="assets/app.js?v=20261212185442"></script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>配置与纪律 · 投资执行档案</title>
+  <link rel="stylesheet" href="assets/style.css?v=20261212185442">
+</head>
+<body data-page="portfolio" class="locked">
+  <div class="top-stripe"></div>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <div class="brand-mark">执</div>
+        <div class="brand-text">
+          <div class="brand-title">投资执行档案</div>
+          <div class="brand-sub">PORTFOLIO · FIELD NOTES</div>
+        </div>
+      </a>
+      <nav class="site-nav" aria-label="主导航"><a href="index.html">总览</a><a href="portfolio.html" class="active">配置与纪律</a><a href="targets.html">买卖目标</a><a href="options.html">Sell Put</a><a href="manual.html">手册与规则</a><a href="sheets.html">原表</a></nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="page-head">
+      <div>
+        <div class="eyebrow">ALLOCATION & DISCIPLINE</div>
+        <h1>目标配置与纪律检查</h1>
+        <p>实时核对 17 项核心资产权重偏离、浮盈亏与建议增减股数；上方总资产支持本地试算（不改动原 Excel）。</p>
+      </div>
+      <div class="page-meta" id="pf-count"></div>
+    </div>
+
+    <section class="kpi-grid" id="pf-kpis"></section>
+
+    <div class="filter-bar">
+      <label class="muted" style="font-size:13px">试算总资产($):</label>
+      <input type="number" id="sim-total" step="5000" min="1000" style="width:120px;font-family:var(--mono)">
+      <input type="search" id="pf-q" placeholder="搜索资产代码或类别…">
+      <select id="pf-cat"></select>
+      <select id="pf-status">
+        <option value="">全部状态</option>
+        <option value="⚠ 减仓">⚠ 减仓（超配）</option>
+        <option value="欠配">欠配（待补）</option>
+        <option value="✓ 达标">✓ 达标</option>
+      </select>
+      <button class="btn" id="pf-reset">重置</button>
+    </div>
+
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>资产 / 类别</th><th class="num">目标 / 实际</th><th>偏离条</th>
+            <th class="num">目标金额</th><th class="num">持仓</th><th class="num">成本价</th>
+            <th class="num">最新价</th><th class="num">当前市值</th><th class="num">浮盈亏</th>
+            <th class="num">建议增减</th><th>纪律状态</th>
+          </tr>
+        </thead>
+        <tbody id="pf-tbody"></tbody>
+      </table>
+    </div>
+    </main>
+  <footer class="wrap site-footer">
+    <span>仅作个人研究与交易纪律记录，不构成任何投资建议</span>
+    <span id="footer-meta"></span>
+  </footer>
+  <script src="assets/vault.js?v=20261212185442"></script>
+  <script src="assets/app.js?v=20261212185442"></script>
+</body>
+</html>

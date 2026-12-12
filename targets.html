@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>买卖目标 · 投资执行档案</title>
+  <link rel="stylesheet" href="assets/style.css?v=20261212185442">
+</head>
+<body data-page="targets" class="locked">
+  <div class="top-stripe"></div>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <div class="brand-mark">执</div>
+        <div class="brand-text">
+          <div class="brand-title">投资执行档案</div>
+          <div class="brand-sub">PORTFOLIO · FIELD NOTES</div>
+        </div>
+      </a>
+      <nav class="site-nav" aria-label="主导航"><a href="index.html">总览</a><a href="portfolio.html">配置与纪律</a><a href="targets.html" class="active">买卖目标</a><a href="options.html">Sell Put</a><a href="manual.html">手册与规则</a><a href="sheets.html">原表</a></nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="page-head">
+      <div>
+        <div class="eyebrow">TARGET ARCHIVE</div>
+        <h1>买卖目标全量筛选</h1>
+        <p>聚合核心股票、目标卖价、目标买价与日本股票；点击任意卡片或行可查看完整斐波那契阶梯与分批计划。</p>
+      </div>
+      <div class="page-meta" id="tg-count"></div>
+    </div>
+
+    <div class="filter-bar" id="tg-bar">
+      <input type="search" id="tg-q" placeholder="搜索代码、节奏提示或备注…">
+      <select id="tg-group">
+        <option value="">全部分类</option>
+        <option value="core">核心股票</option>
+        <option value="sell">目标卖价</option>
+        <option value="buy">目标买价</option>
+        <option value="jp">日本股票</option>
+      </select>
+      <select id="tg-status">
+        <option value="">全部状态</option>
+        <option value="已达标">已达标</option>
+        <option value="接近">接近</option>
+        <option value="等待">等待</option>
+        <option value="买价追踪">买价追踪</option>
+      </select>
+      <select id="tg-signal">
+        <option value="">全部技术信号</option>
+        <option value="oversold">RSI ≤ 30 超卖</option>
+        <option value="overbought">RSI ≥ 70 超买</option>
+        <option value="div">周线背离预警</option>
+        <option value="bull">日线金叉 / 多头增强</option>
+      </select>
+      <select id="tg-sort">
+        <option value="default">默认排序</option>
+        <option value="dist">距第 1 挂单最近</option>
+        <option value="rsi_asc">RSI 从低到高</option>
+        <option value="pnl_asc">盈亏% 从低到高</option>
+        <option value="mv_desc">持仓市值从大到小</option>
+      </select>
+      <label class="check-pill"><input type="checkbox" id="tg-hold">仅看持仓</label>
+      <label class="check-pill"><input type="checkbox" id="tg-plan">仅有挂单</label>
+      <div class="seg-group" id="tg-view">
+        <button class="btn btn-active" data-view="cards">卡片</button>
+        <button class="btn" data-view="table">表格</button>
+      </div>
+      <button class="btn" id="tg-reset">重置</button>
+    </div>
+
+    <div id="tg-out"></div>
+    </main>
+  <footer class="wrap site-footer">
+    <span>仅作个人研究与交易纪律记录，不构成任何投资建议</span>
+    <span id="footer-meta"></span>
+  </footer>
+  <script src="assets/vault.js?v=20261212185442"></script>
+  <script src="assets/app.js?v=20261212185442"></script>
+</body>
+</html>
