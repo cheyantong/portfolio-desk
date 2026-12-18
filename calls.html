@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Buy Call · 投资执行档案</title>
+  <link rel="stylesheet" href="assets/style.css?v=20261219075943">
+</head>
+<body data-page="calls" class="locked">
+  <div class="top-stripe"></div>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <div class="brand-mark">执</div>
+        <div class="brand-text">
+          <div class="brand-title">投资执行档案</div>
+          <div class="brand-sub">PORTFOLIO · FIELD NOTES</div>
+        </div>
+      </a>
+      <nav class="site-nav" aria-label="主导航"><a href="index.html">总览</a><a href="portfolio.html">配置与纪律</a><a href="targets.html">买卖目标</a><a href="options.html">Sell Put</a><a href="calls.html" class="active">Buy Call</a><a href="manual.html">手册与规则</a><a href="sheets.html">原表</a></nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="page-head">
+      <div>
+        <div class="eyebrow">LONG CALL MONITOR</div>
+        <h1>Buy Call 持仓与止盈锁利</h1>
+        <p>实时跟踪买方看涨期权现价、正股目标价、回撤锁利保护位与一键复制卖出平仓（STC）指令。</p>
+      </div>
+      <div class="page-meta" id="call-count"></div>
+    </div>
+
+    <section class="kpi-grid" id="call-kpis"></section>
+
+    <div class="filter-bar">
+      <input type="search" id="call-q" placeholder="搜索标的或操作建议…">
+      <div class="seg-group" id="call-view">
+        <button class="btn btn-active" data-view="cards">卡片</button>
+        <button class="btn" data-view="table">表格</button>
+      </div>
+      <button class="btn" id="call-reset">重置</button>
+    </div>
+
+    <div id="call-out"></div>
+    </main>
+  <footer class="wrap site-footer">
+    <span>仅作个人研究与交易纪律记录，不构成任何投资建议</span>
+    <span id="footer-meta"></span>
+  </footer>
+  <script src="assets/vault.js?v=20261219075943"></script>
+  <script src="assets/app.js?v=20261219075943"></script>
+</body>
+</html>
